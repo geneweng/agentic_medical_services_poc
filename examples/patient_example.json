@@ -1,0 +1,19 @@
+{
+  "description": "Example patient from the DMCommunity Apr-2026 challenge prompt.",
+  "age": 58,
+  "lean_body_weight_kg": 78,
+  "pcr_mg_per_dl": 1.85,
+  "penicillin_allergy": true,
+  "current_medications": ["Coumadin"],
+  "expected": {
+    "ccr_ml_per_min_approx": 48.02,
+    "drug": "Levofloxacin",
+    "dose_mg": 200,
+    "interval_hours": 24,
+    "duration_days": 14,
+    "interaction": {
+      "with": "Coumadin",
+      "severity": "Major"
+    }
+  }
+}
